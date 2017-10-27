@@ -18,3 +18,10 @@
 - Influencer Accounts
 - Influencer Questions about Press Releases
 - Notifications w/ Questions being featured there (for marketers)
+
+## Beyond
+
+- Social Media Management (starting with Twitter and Facebook)
+- Newsletter Creation and Distribution
+- Template Creator
+- Simple Graphic Design creator (for memes and other content)
