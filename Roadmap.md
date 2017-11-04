@@ -8,20 +8,22 @@
 
 ## Beta 2 - version 0.4
 
+- Newsletter Creation and Distribution
+  - Unsubscribe Necessary
 - Improved Email templates
 - Improved deployment documentation
-- FAQ Area
 - Company Press Kit detailing company and providing logos and other resources
+- Social Media Management (starting with Twitter)
 
 ## Beta 3 - version 0.5
 
 - Influencer Accounts
 - Influencer Questions about Press Releases
 - Notifications w/ Questions being featured there (for marketers)
+- FAQ Area
+- Facebook Added to Social Media Management
 
 ## Beyond
 
-- Social Media Management (starting with Twitter and Facebook)
-- Newsletter Creation and Distribution
-- Template Creator
 - Simple Graphic Design creator (for memes and other content)
+- Mobile Companion App
