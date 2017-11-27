@@ -44,7 +44,7 @@ Next clone the Leaflet Bomb repository:
 Enter the leafletbomb directory that should now be on your machine, and run these two commands:
 
 ```
-npm install
+meteor npm install
 meteor update
 ```
 
